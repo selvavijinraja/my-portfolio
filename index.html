@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijin</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <nav>
+        <h1 class="logo">Selva Vijin Raj</h1>
+        
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#projects">projects</a></li>
+            <!-- <li><a href="">contact</a></li> -->
+        </ul>
+        <button><a href="#contactme">contact me</a></button>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <main id="home">
+        <aside class="left">
+            <h3>Hello</h3>
+            <h1>I am <span>Vijin</span></h1>
+            <h2>FullStack Developer</h2>
+            <p>Building high-performance web applications with Java, Spring Boot, SQL, and modern frontend technologies.</p>
+            <button><a href="./files/resume_selva.pdf" target="_blank">Download CV</a></button>
+            <button><a href="https://mail.google.com/mail/?view=cm&fs=1&to=asvr2004@gmail.com&su=Hiring%20Opportunity&body=Hello%20Selva," target="_blank">Hire Me</a></button>
+        </aside>
+        <aside class="right">
+            <img src="./images/vijin.JPG" alt="image">
+        </aside>
+    </main>
+
+    <section id="about">
+        <h1>What I do</h1>
+        <div class="card">
+            <h2>Frontend Development</h2>
+            <p>Building responsive and interactive web interfaces using HTML, CSS, JavaScript, and modern frontend technologies.</p>
+        </div>
+        <div class="card">
+            <h2>Backend Development (Spring Boot)</h2>
+            <p>Skilled in building backend applications with Spring Boot, REST APIs, Spring Data JPA, and MySQL following clean architecture and best practices.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Database Management</h2>
+            <p>Designing and managing relational databases using PostgreSQL, writing optimized SQL queries, and ensuring efficient data storage and retrieval.
+            </p>
+        </div>
+        
+    </section>
+
+    <section id="projects">
+        <h1>My Projects</h1>
+        <p>Real-world applications built to strengthen my software development skills.</p>
+        
+        <div class="inner">
+            <!-- <div class="projectCard">
+                <img src="" alt="ecomapp">
+                <h3>ECommerce App</h3>
+                <p>Developed a full-stack e-commerce application using HTML, CSS, JavaScript, Spring Boot, and PostgreSQL, with product data integrated from the Fake Store API.</p>
+            </div> -->
+            <div class="projectCard">
+                <img src="./images/todoApp.jpg" alt="todoapp">
+                <h3>Todo App</h3>
+                <p>Developed a full-stack To-Do application using HTML, CSS, JavaScript, Spring Boot, and PostgreSQL with CRUD functionality.</p>
+                <a href="https://github.com/selvavijinraja/ToDo-FullStackApp" target="_blank"><button>View Code</button></a>
+            </div>
+            <div class="projectCard">
+                <img src="./images/calculator.jpg" alt="calculater">
+                <h3>Calculator</h3>
+                <p>Developed a responsive calculator application using HTML, CSS, and JavaScript with real-time arithmetic operations.</p>
+                <a href="https://selvavijinraja.github.io/calculator/" target="_blank"><button>View Live</button></a>
+            </div>
+            <div class="projectCard">
+                <img src="./images/pwdGenerator.jpg" alt="passwordgen">
+                <h3>Password Generator</h3>
+                <p>Developed a secure password generator using HTML, CSS, and JavaScript with password visibility and one-click copy functionality.</p>
+                <a href="https://selvavijinraja.github.io/password-generator/" target="_blank"><button>View Live</button></a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- contact -->
+
+    <section class="contact" id="contactme">
+        <h1>Contact Me</h1>
+        <p>Please fill out the form below to discuss any work opportunities.</p>
+
+        <form action="https://formsubmit.co/00f44f572df6da69d56dcfffd9a745ff" method="POST">
+            <input type="hidden" name="_subject" value="New Portfolio Message">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://selvavijinraja.github.io/my-portfolio/thankyou.html">
+            <input type="text" name="name" placeholder="enter your name">
+            <input type="email" name="email" placeholder="enter your email">
+            <textarea placeholder="your message" name="message"></textarea>
+            <button>Submit</button>
+        </form>
+    </section>
+
+    <!-- footer -->
+
+    <footer>
+        <p> Copyright &copy; MyPortfolio All Rights Reserved </p>
+    </footer>
+
+
+</body>
+</html>
