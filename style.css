@@ -38,7 +38,8 @@ nav>button{
     font-weight: bold;
     border: none;
     cursor: pointer;
-    font-size: 17px;
+    font-size: 1.3rem;
+    /* font-size: 17px; */
     transition: 0.5s ease-in;
 }
 
@@ -107,12 +108,12 @@ main>.right{
 }
 
 main>.left>h3{
-    font-size: 40px;
+    font-size: 2.5rem;
     margin-bottom: 20px;
 }
 
 main>.left>h1{
-    font-size: 80px;
+    font-size: 5rem;
     margin-bottom: 20px;
 }
 
@@ -346,6 +347,39 @@ main>.right>img{
     margin: 0px auto;
 }
 
+.contact>.links{
+    /* background-color: green; */
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.contact>.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9rem;
+}
+
+.contact>.links>a>.fa-brands{
+    font-size: 3rem;
+    color: white;
+    /* cursor: pointer; */
+}
+
+.contact>.links>a>img{
+    background-color: white;
+    height:3rem;
+    width:3rem;
+    border-radius: 10px;
+}
+
+
+
+.contact>a{
+    color: #ccc;
+}
+
 /* footer */
 
 footer{
@@ -362,12 +396,53 @@ footer{
 /* responsive */
 
 @media(max-width:900px){
+    nav{
+        height: 10%;
+        background-color: #333;
+        position: relative;
+    }
     nav > ul{
         display: none;
     }
 
     main{
-        flex-direction: column;
+        flex-direction: column-reverse;
+        
+    }
+
+    main>.left>h3{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    main>.left>h1{
+        font-size: 4rem;
+        text-align: center;
+    }
+
+    main>.left>h2{
+        font-size: 3rem;
+        text-align: center;
+    }
+
+    main>.left>p{
+        width: 100%;
+    }
+
+    main>.left>button{
+        width: 45%;
+    }
+
+    main>.right{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main>.right>img{
+        
+        width: 70%;
+        object-fit: contain;
     }
 
     #projects > .inner{
@@ -378,8 +453,8 @@ footer{
         width: 100%;
     }
 
-    h1{
-        font-size: 50px;
+    .contact>.links{
+        gap: 3rem;
     }
 
     h2{
