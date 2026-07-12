@@ -42,6 +42,9 @@ nav>button{
     /* font-size: 17px; */
     transition: 0.5s ease-in;
 }
+nav>button>a{
+    width: 100%;
+}
 
 nav>button:hover{
     scale: 1.05;
@@ -143,7 +146,7 @@ main>.left>button{
     font-size: 25px;
     /* margin-bottom: 30px; */
     cursor: pointer;
-    transition: 0.5s ease-in;
+    transition: 0.5s ease-in;   
 }
 
 main>.left>button:hover{
@@ -401,6 +404,9 @@ footer{
         background-color: #333;
         position: relative;
     }
+    nav>.logo{
+        width: 60%;
+    }
     nav > ul{
         display: none;
     }
@@ -441,7 +447,7 @@ footer{
 
     main>.right>img{
         
-        width: 70%;
+        width: 90%;
         object-fit: contain;
     }
 
@@ -456,7 +462,9 @@ footer{
     .contact>.links{
         gap: 3rem;
     }
-
+    .contact>form{
+        width: 95%;
+    }
     h2{
         font-size: 40px;
     }
